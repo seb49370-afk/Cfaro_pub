@@ -44,7 +44,7 @@ document.addEventListener("click", (event) => {
 });
 
 window.addEventListener("resize", () => {
-  if (window.innerWidth > 860) {
+  if (window.innerWidth > 960) {
     setMenu(false);
   }
 });

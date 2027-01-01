@@ -1,20 +1,30 @@
 # Céline Faro — Hypnothérapeute
 
-Site vitrine statique pour Céline Faro, hypnothérapeute à Ergué-Gabéric. La page d’accueil met en avant la spécialisation auprès des enfants et présente également les accompagnements des adolescents et des adultes.
+Site vitrine statique pour Céline Faro, hypnothérapeute à Ergué-Gabéric. Le site présente à parts égales les accompagnements des enfants, des adolescents et des adultes, et met en avant son intervention en pédiatrie à l’Hôpital de Quimper.
 
 ## Fonctionnalités
 
-- Page unique responsive pour mobile, tablette et ordinateur
-- Navigation mobile accessible au clavier
-- Réservation en ligne via Itiaki dans l’en-tête, l’accueil et le dernier appel à l’action
-- Présentations de l’hypnose ericksonienne et de la thérapie brève IMO
-- Parcours professionnel, tarifs et informations pratiques
-- Nouvelle adresse, plan d’accès et photos compacts avec agrandissement
-- Portrait de Céline dans un format réduit pour rassurer sans dominer l’accueil
+- Huit pages responsive pour mobile, tablette et ordinateur
+- Navigation avec page active et menu mobile accessible au clavier
+- Réservation en ligne via Itiaki avec des boutons harmonisés à la charte du site
+- Pages dédiées à chaque public, aux techniques, au parcours, aux informations pratiques et aux tarifs
 - Intervention en pédiatrie à l’Hôpital de Quimper mise en avant
-- Identité graphique harmonisée avec le logo papillon fourni
+- Vrai papillon fourni utilisé dans l’accueil et dans le favicon
+- Portrait de Céline limité à un petit médaillon dans sa page de parcours
+- Plan et photos du cabinet compacts avec agrandissement en plein écran
 - Animations respectant `prefers-reduced-motion`
 - Aucun outil de build ni dépendance JavaScript
+
+## Pages
+
+- `index.html` : accueil équilibré entre enfants, ados et adultes
+- `enfants.html` : accompagnement des enfants et informations pour les parents
+- `ados.html` : hypnose et IMO pour les adolescents
+- `adultes.html` : hypnose et IMO pour les adultes
+- `techniques.html` : définitions de l’hypnose et de l’IMO, protocole en trois séances
+- `parcours.html` : expérience hospitalière, formations et travail en réseau
+- `infos-pratiques.html` : adresse, plan d’accès, photos et rendez-vous
+- `tarifs.html` : tarifs, règlement et prise en charge
 
 ## Charte graphique
 
@@ -23,17 +33,17 @@ Site vitrine statique pour Céline Faro, hypnothérapeute à Ergué-Gabéric. La
 - Rose vif : `#E85DAB`
 - Rose poudré : `#F3D7E5` et `#FBEEF5`
 - Blanc cassé : `#FFF9FC`
+- Boutons de réservation : prune au repos et framboise au survol
 
 ## Nouvelle adresse
 
 Depuis le 1er janvier 2027, le cabinet se trouve au 3 place Jean Le Corre, 29500 Ergué-Gabéric. L’accès se fait par la venelle de la Mairie.
 
-## Structure
+## Fichiers partagés
 
-- `index.html` : contenus et structure sémantique
-- `styles.css` : identité visuelle et mise en page responsive
+- `styles.css` : identité visuelle, composants et mise en page responsive
 - `script.js` : menu mobile, animations et année du pied de page
-- `assets/` : logo, portrait de Céline, plan d’accès, photos du cabinet et favicon
+- `assets/` : logo, vrai papillon, favicon, petit portrait, plan d’accès et photos du cabinet
 
 ## Prévisualisation locale
 
@@ -49,6 +59,6 @@ Les boutons de réservation ouvrent la page [Itiaki de Céline Faro](https://rdv
 
 ## Avant publication
 
-Les coordonnées téléphoniques et l’adresse e-mail n’ont pas été fournis. Elles restent à ajouter dans la section « Informations pratiques » avant la mise en ligne.
+Les coordonnées téléphoniques et l’adresse e-mail n’ont pas été fournis. Elles restent à ajouter dans la page « Infos pratiques », notamment pour les rendez-vous téléphoniques des enfants de moins de 6 ans.
 
-Le portrait de Céline est optimisé pour l’accueil et ses métadonnées ont été retirées. Les photos du cabinet sont chargées en différé et leurs métadonnées EXIF/GPS ont également été retirées. Les polices Fraunces et DM Sans sont chargées depuis Google Fonts, avec des polices système de secours.
+Le petit portrait et le papillon ont été optimisés et leurs métadonnées ont été retirées. Les photos du cabinet sont chargées en différé et leurs métadonnées EXIF/GPS ont également été retirées. Les polices Fraunces et DM Sans sont chargées depuis Google Fonts, avec des polices système de secours.
