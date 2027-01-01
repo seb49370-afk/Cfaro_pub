@@ -11,7 +11,7 @@ Site vitrine statique pour Céline Faro, auxiliaire de puériculture et hypnoth�
 - Double rôle de Céline et poursuite de son exercice en pédiatrie, principalement à l’Hôpital de Quimper, avec un cabinet à mi-temps
 - Vrai papillon fourni utilisé dans l’accueil et dans le favicon
 - Portrait de Céline agrandi dans un médaillon de la page parcours, sans mention hospitalière sous la photo
-- Plan d’accès vectoriel professionnel et photos du cabinet compactes avec agrandissement
+- Plan d’accès d’origine et photos du cabinet compactes avec agrandissement
 - Page « Mentions légales » avec des zones explicitement marquées « À compléter »
 - Animations respectant `prefers-reduced-motion`
 - Aucun outil de build ni dépendance JavaScript
@@ -24,7 +24,7 @@ Site vitrine statique pour Céline Faro, auxiliaire de puériculture et hypnoth�
 - `adultes.html` : hypnose et IMO pour les adultes
 - `techniques.html` : définitions de l’hypnose et de l’IMO, protocole en trois séances
 - `parcours.html` : expérience hospitalière toujours active, formations et réseau de cinq professions libérales
-- `infos-pratiques.html` : adresse, plan d’accès vectoriel, photos et rendez-vous
+- `infos-pratiques.html` : adresse, plan d’accès d’origine, photos et rendez-vous
 - `tarifs.html` : tarifs, règlement et prise en charge
 - `mentions-legales.html` : informations légales à compléter avant publication
 
@@ -45,7 +45,7 @@ Depuis le 1er janvier 2027, le cabinet se trouve au 3 place Jean Le Corre, 29500
 
 - `styles.css` : identité visuelle, composants et mise en page responsive
 - `script.js` : menu mobile, animations et année du pied de page
-- `assets/` : logo, vrai papillon, favicon, portrait medium, plan vectoriel et photos du cabinet
+- `assets/` : logo, vrai papillon, favicon, portrait medium, plan d’accès d’origine et photos du cabinet
 
 ## Prévisualisation locale
 
