@@ -8,15 +8,24 @@ Site vitrine statique pour Céline Faro, hypnothérapeute à Ergué-Gabéric. La
 - Navigation mobile accessible au clavier
 - Présentations de l’hypnose ericksonienne et de la thérapie brève IMO
 - Parcours professionnel, tarifs et informations pratiques
-- Illustrations vectorielles locales et animations respectant `prefers-reduced-motion`
+- Identité graphique harmonisée avec le logo papillon fourni
+- Animations respectant `prefers-reduced-motion`
 - Aucun outil de build ni dépendance JavaScript
+
+## Charte graphique
+
+- Prune : `#351827`, `#4A1F38` et `#2B1222`
+- Framboise : `#B51763`
+- Rose vif : `#E85DAB`
+- Rose poudré : `#F3D7E5` et `#FBEEF5`
+- Blanc cassé : `#FFF9FC`
 
 ## Structure
 
 - `index.html` : contenus et structure sémantique
 - `styles.css` : identité visuelle et mise en page responsive
 - `script.js` : menu mobile, animations et année du pied de page
-- `assets/` : illustration et favicon SVG
+- `assets/` : logo fourni, papillon détouré et optimisé, favicon SVG
 
 ## Prévisualisation locale
 
