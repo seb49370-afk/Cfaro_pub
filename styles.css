@@ -206,6 +206,22 @@ section {
   box-shadow: 0 14px 30px rgba(53, 24, 39, 0.18);
 }
 
+.btn-itiaki {
+  padding: 0.8em;
+  border-radius: 0.4em;
+  background: #bf9fff;
+  color: #333333;
+}
+
+.btn-itiaki:hover {
+  background: #a181e1;
+  color: #1f1f1f;
+}
+
+.btn-itiaki:focus-visible {
+  outline-color: #351827;
+}
+
 .text-link {
   display: inline-flex;
   align-items: center;
@@ -373,6 +389,18 @@ section {
 .main-nav .nav-cta:hover {
   background: var(--plum-dark);
   transform: translateY(-1px);
+}
+
+.main-nav .nav-cta.btn-itiaki {
+  padding: 0.8em;
+  border-radius: 0.4em;
+  background: #bf9fff;
+  color: #333333;
+}
+
+.main-nav .nav-cta.btn-itiaki:hover {
+  background: #a181e1;
+  color: #1f1f1f;
 }
 
 .menu-toggle {
