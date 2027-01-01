@@ -1812,6 +1812,44 @@ section {
   font-weight: 500;
 }
 
+.role-note {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 22px;
+  padding: 24px 28px;
+  border-radius: 22px;
+  background: var(--plum);
+  color: var(--white);
+}
+
+.role-note-icon {
+  display: grid;
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--rose-light);
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.role-note strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+.role-note p {
+  margin: 5px 0 0;
+  color: #f0dce7;
+  font-size: 0.86rem;
+  line-height: 1.65;
+}
+
 .schedule-note {
   display: flex;
   align-items: center;
@@ -2643,6 +2681,17 @@ section {
 
   .hero-butterfly {
     padding: 20px;
+  }
+
+  .role-note {
+    align-items: flex-start;
+    padding: 22px;
+  }
+
+  .role-note-icon {
+    flex-basis: 40px;
+    width: 40px;
+    height: 40px;
   }
 }
 

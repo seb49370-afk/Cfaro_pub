@@ -1,6 +1,6 @@
 # Céline Faro — Hypnothérapeute
 
-Site vitrine statique pour Céline Faro, hypnothérapeute à Ergué-Gabéric. Le site présente à parts égales les accompagnements des enfants, des adolescents et des adultes, et met en avant son intervention en pédiatrie à l’Hôpital de Quimper.
+Site vitrine statique pour Céline Faro, auxiliaire de puériculture et hypnothérapeute à Ergué-Gabéric. Le site présente à parts égales les accompagnements des enfants, des adolescents et des adultes. Il précise que Céline exerce toujours en pédiatrie, principalement à l’Hôpital de Quimper, et que son cabinet constitue une activité à mi-temps.
 
 ## Fonctionnalités
 
@@ -8,7 +8,7 @@ Site vitrine statique pour Céline Faro, hypnothérapeute à Ergué-Gabéric. Le
 - Navigation avec page active et menu mobile accessible au clavier
 - Réservation en ligne via Itiaki avec des boutons harmonisés à la charte du site
 - Pages dédiées à chaque public, aux techniques, au parcours, aux informations pratiques, aux tarifs et aux mentions légales
-- Intervention en pédiatrie à l’Hôpital de Quimper mise en avant
+- Double rôle de Céline et poursuite de son exercice en pédiatrie, principalement à l’Hôpital de Quimper, avec un cabinet à mi-temps
 - Vrai papillon fourni utilisé dans l’accueil et dans le favicon
 - Portrait de Céline agrandi dans un médaillon de la page parcours, sans mention hospitalière sous la photo
 - Plan d’accès vectoriel professionnel et photos du cabinet compactes avec agrandissement
@@ -23,7 +23,7 @@ Site vitrine statique pour Céline Faro, hypnothérapeute à Ergué-Gabéric. Le
 - `ados.html` : hypnose et IMO pour les adolescents
 - `adultes.html` : hypnose et IMO pour les adultes
 - `techniques.html` : définitions de l’hypnose et de l’IMO, protocole en trois séances
-- `parcours.html` : expérience hospitalière, formations et travail en réseau
+- `parcours.html` : expérience hospitalière toujours active, formations et réseau de cinq professions libérales
 - `infos-pratiques.html` : adresse, plan d’accès vectoriel, photos et rendez-vous
 - `tarifs.html` : tarifs, règlement et prise en charge
 - `mentions-legales.html` : informations légales à compléter avant publication
