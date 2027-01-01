@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 620">
+  <rect width="640" height="620" fill="#dfe9dc"/>
+  <circle cx="474" cy="134" r="72" fill="#f2c66d"/>
+  <circle cx="474" cy="134" r="91" fill="none" stroke="#f7dfaa" stroke-width="2"/>
+  <path d="M74 172c14-25 52-25 66 0 25-13 55 4 55 28H45c0-17 12-25 29-28Z" fill="#fffdf8" opacity=".72"/>
+  <path d="M410 242c10-19 39-19 50 0 19-10 41 3 41 21h-113c0-13 9-19 22-21Z" fill="#fffdf8" opacity=".55"/>
+  <path d="M0 410c104-60 189-56 278 5 93-83 209-91 362-20v225H0V410Z" fill="#c8dac5"/>
+  <path d="M0 478c130-52 244-38 338 27 90-54 190-60 302-25v140H0V478Z" fill="#aec9af"/>
+  <path d="M89 409c-4-50 2-93 20-129M109 351c-25-8-39-25-43-50 25 2 40 18 43 50ZM105 314c22-10 34-28 35-52-23 5-35 22-35 52ZM91 385c-23-5-39-19-47-42 23-1 40 14 47 42Z" fill="none" stroke="#52745f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M536 438c2-42 12-77 31-105M552 385c22-7 35-22 39-44-22 1-36 16-39 44ZM559 354c-19-9-29-24-29-45 20 4 30 19 29 45Z" fill="none" stroke="#52745f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="326" cy="525" rx="190" ry="31" fill="#8fb398" opacity=".48"/>
+  <path d="M283 405c-37 20-73 57-46 79 26 21 72-5 83-38" fill="none" stroke="#35594b" stroke-width="38" stroke-linecap="round"/>
+  <path d="M357 405c37 20 73 57 46 79-26 21-72-5-83-38" fill="none" stroke="#35594b" stroke-width="38" stroke-linecap="round"/>
+  <path d="M225 483c-12 2-23 10-27 20 15 9 39 8 55-2" fill="#263f36"/>
+  <path d="M415 483c12 2 23 10 27 20-15 9-39 8-55-2" fill="#263f36"/>
+  <path d="M275 313c27-18 63-18 90 0l18 112c-39 25-87 25-126 0l18-112Z" fill="#d97b57"/>
+  <path d="M275 313c27-18 63-18 90 0l4 25c-31 15-67 15-98 0l4-25Z" fill="#e99a70"/>
+  <path d="M278 334c-23 22-38 55-34 83 2 17 17 25 32 17l42-25" fill="none" stroke="#bd8262" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M362 334c23 22 38 55 34 83-2 17-17 25-32 17l-42-25" fill="none" stroke="#bd8262" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="318" cy="409" r="13" fill="#bd8262"/>
+  <circle cx="322" cy="409" r="13" fill="#bd8262"/>
+  <path d="M301 289v25c0 12 38 12 38 0v-25" fill="#bd8262"/>
+  <circle cx="320" cy="244" r="55" fill="#c98e68"/>
+  <path d="M267 246c-5-42 18-72 55-72 39 0 61 29 54 74-12-8-20-23-23-39-19 22-47 32-86 37Z" fill="#3d3531"/>
+  <path d="M270 229c-12-5-20 3-17 17 2 12 10 19 21 16M370 229c12-5 20 3 17 17-2 12-10 19-21 16" fill="#c98e68"/>
+  <path d="M293 248c5 4 10 4 15 0M332 248c5 4 10 4 15 0" fill="none" stroke="#493a33" stroke-width="3" stroke-linecap="round"/>
+  <path d="M310 273c7 5 14 5 21 0" fill="none" stroke="#8f5548" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="284" cy="265" r="7" fill="#df9a7d" opacity=".55"/>
+  <circle cx="356" cy="265" r="7" fill="#df9a7d" opacity=".55"/>
+  <path d="m320 342 5 10 11 2-8 8 2 11-10-5-10 5 2-11-8-8 11-2 5-10Z" fill="#f7d77e"/>
+  <g transform="translate(438 422)">
+    <circle cx="-22" cy="-38" r="17" fill="#a97755"/>
+    <circle cx="22" cy="-38" r="17" fill="#a97755"/>
+    <circle cx="0" cy="-15" r="37" fill="#bd8b64"/>
+    <ellipse cx="0" cy="48" rx="38" ry="45" fill="#bd8b64"/>
+    <ellipse cx="0" cy="-7" rx="15" ry="12" fill="#e7bd94"/>
+    <circle cx="-13" cy="-22" r="3.5" fill="#3d3531"/>
+    <circle cx="13" cy="-22" r="3.5" fill="#3d3531"/>
+    <path d="M-5-7c3 3 7 3 10 0" fill="none" stroke="#3d3531" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M-25 42c-17 2-25 13-22 27M25 42c17 2 25 13 22 27" fill="none" stroke="#a97755" stroke-width="17" stroke-linecap="round"/>
+    <path d="M0 25v35" stroke="#f2c66d" stroke-width="8"/>
+  </g>
+  <g fill="#fffdf8">
+    <path d="m170 112 4 9 9 4-9 4-4 9-4-9-9-4 9-4 4-9Z"/>
+    <path d="m548 260 3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z"/>
+    <path d="m208 250 3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z"/>
+  </g>
+  <g fill="none" stroke="#fffdf8" stroke-width="3" stroke-linecap="round" opacity=".8">
+    <path d="M151 302c14-9 28-9 42 0M395 102c14-9 28-9 42 0"/>
+  </g>
+</svg>

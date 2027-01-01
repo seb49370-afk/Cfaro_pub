@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="19" fill="#294c3f"/>
+  <path d="M13 45V29a19 19 0 0 1 38 0v16" fill="none" stroke="#dce8dc" stroke-width="2" opacity=".45"/>
+  <text x="31" y="40" text-anchor="middle" fill="#fffdf8" font-family="Georgia,serif" font-size="25" font-weight="700">CF</text>
+  <path d="m49 12 1.6 3.4L54 17l-3.4 1.6L49 22l-1.6-3.4L44 17l3.4-1.6L49 12Z" fill="#f2c66d"/>
+</svg>
