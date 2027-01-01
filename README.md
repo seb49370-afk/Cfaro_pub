@@ -4,14 +4,15 @@ Site vitrine statique pour Céline Faro, hypnothérapeute à Ergué-Gabéric. Le
 
 ## Fonctionnalités
 
-- Huit pages responsive pour mobile, tablette et ordinateur
+- Neuf pages responsive pour mobile, tablette et ordinateur
 - Navigation avec page active et menu mobile accessible au clavier
 - Réservation en ligne via Itiaki avec des boutons harmonisés à la charte du site
-- Pages dédiées à chaque public, aux techniques, au parcours, aux informations pratiques et aux tarifs
+- Pages dédiées à chaque public, aux techniques, au parcours, aux informations pratiques, aux tarifs et aux mentions légales
 - Intervention en pédiatrie à l’Hôpital de Quimper mise en avant
 - Vrai papillon fourni utilisé dans l’accueil et dans le favicon
-- Portrait de Céline limité à un petit médaillon dans sa page de parcours
-- Plan et photos du cabinet compacts avec agrandissement en plein écran
+- Portrait de Céline agrandi dans un médaillon de la page parcours, sans mention hospitalière sous la photo
+- Plan d’accès vectoriel professionnel et photos du cabinet compactes avec agrandissement
+- Page « Mentions légales » avec des zones explicitement marquées « À compléter »
 - Animations respectant `prefers-reduced-motion`
 - Aucun outil de build ni dépendance JavaScript
 
@@ -23,8 +24,9 @@ Site vitrine statique pour Céline Faro, hypnothérapeute à Ergué-Gabéric. Le
 - `adultes.html` : hypnose et IMO pour les adultes
 - `techniques.html` : définitions de l’hypnose et de l’IMO, protocole en trois séances
 - `parcours.html` : expérience hospitalière, formations et travail en réseau
-- `infos-pratiques.html` : adresse, plan d’accès, photos et rendez-vous
+- `infos-pratiques.html` : adresse, plan d’accès vectoriel, photos et rendez-vous
 - `tarifs.html` : tarifs, règlement et prise en charge
+- `mentions-legales.html` : informations légales à compléter avant publication
 
 ## Charte graphique
 
@@ -43,7 +45,7 @@ Depuis le 1er janvier 2027, le cabinet se trouve au 3 place Jean Le Corre, 29500
 
 - `styles.css` : identité visuelle, composants et mise en page responsive
 - `script.js` : menu mobile, animations et année du pied de page
-- `assets/` : logo, vrai papillon, favicon, petit portrait, plan d’accès et photos du cabinet
+- `assets/` : logo, vrai papillon, favicon, portrait medium, plan vectoriel et photos du cabinet
 
 ## Prévisualisation locale
 
@@ -61,4 +63,6 @@ Les boutons de réservation ouvrent la page [Itiaki de Céline Faro](https://rdv
 
 Les coordonnées téléphoniques et l’adresse e-mail n’ont pas été fournis. Elles restent à ajouter dans la page « Infos pratiques », notamment pour les rendez-vous téléphoniques des enfants de moins de 6 ans.
 
-Le petit portrait et le papillon ont été optimisés et leurs métadonnées ont été retirées. Les photos du cabinet sont chargées en différé et leurs métadonnées EXIF/GPS ont également été retirées. Les polices Fraunces et DM Sans sont chargées depuis Google Fonts, avec des polices système de secours.
+La page « Mentions légales » contient plusieurs zones « À compléter » : hébergement, contacts, propriété intellectuelle, données personnelles, cookies et conditions d’utilisation. Elles doivent être renseignées et validées avant la mise en ligne.
+
+Le portrait medium et le papillon ont été optimisés et leurs métadonnées ont été retirées. Les photos du cabinet sont chargées en différé et leurs métadonnées EXIF/GPS ont également été retirées. Les polices Fraunces et DM Sans sont chargées depuis Google Fonts, avec des polices système de secours.

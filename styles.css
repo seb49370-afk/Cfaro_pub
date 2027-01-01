@@ -451,7 +451,7 @@ section {
 
 .page-hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 320px;
+  grid-template-columns: minmax(0, 1fr) 380px;
   align-items: center;
   gap: 64px;
 }
@@ -505,8 +505,8 @@ section {
 
 .profile-card img {
   flex-shrink: 0;
-  width: 112px;
-  height: 112px;
+  width: 180px;
+  height: 180px;
   border: 4px solid var(--blush);
   border-radius: 50%;
   object-fit: cover;
@@ -525,6 +525,92 @@ section {
   color: var(--muted);
   font-size: 0.78rem;
   line-height: 1.55;
+}
+
+.legal-notice {
+  margin-bottom: 28px;
+  padding: 22px 26px;
+  border: 1px solid #e5b7ca;
+  border-radius: 20px;
+  background: var(--blush-light);
+}
+
+.legal-notice strong {
+  display: block;
+  margin-bottom: 6px;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+}
+
+.legal-notice p {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.legal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.legal-card {
+  padding: 30px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--white);
+}
+
+.legal-card h2 {
+  margin-bottom: 18px;
+  font-size: 1.55rem;
+}
+
+.legal-card p {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.legal-placeholder {
+  padding: 14px 16px;
+  border-left: 3px solid var(--raspberry);
+  border-radius: 0 12px 12px 0;
+  background: var(--blush-light);
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.legal-list {
+  margin: 0;
+}
+
+.legal-list > div {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 16px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.legal-list > div:last-child {
+  border-bottom: 0;
+}
+
+.legal-list dt {
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.legal-list dd {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.86rem;
+  overflow-wrap: anywhere;
+}
+
+.legal-card p:last-child,
+.legal-card .legal-placeholder:last-child {
+  margin-bottom: 0;
 }
 
 .card-grid-two {
@@ -1640,7 +1726,7 @@ section {
   display: block;
   width: 100%;
   height: 380px;
-  background: #f2f3f7;
+  background: var(--blush-light);
   object-fit: contain;
 }
 
@@ -2547,8 +2633,8 @@ section {
   }
 
   .profile-card img {
-    width: 96px;
-    height: 96px;
+    width: 140px;
+    height: 140px;
   }
 
   .schedule-note .text-link {
@@ -2557,6 +2643,21 @@ section {
 
   .hero-butterfly {
     padding: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .legal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .legal-card {
+    padding: 24px;
+  }
+
+  .legal-list > div {
+    grid-template-columns: 1fr;
+    gap: 4px;
   }
 }
 
