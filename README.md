@@ -9,8 +9,9 @@ Site vitrine statique pour Céline Faro, hypnothérapeute à Ergué-Gabéric. La
 - Réservation en ligne via Itiaki dans l’en-tête, l’accueil et le dernier appel à l’action
 - Présentations de l’hypnose ericksonienne et de la thérapie brève IMO
 - Parcours professionnel, tarifs et informations pratiques
-- Nouvelle adresse, plan d’accès et photos du cabinet
-- Portrait de Céline mis en avant pour rassurer les patients
+- Nouvelle adresse, plan d’accès et photos compacts avec agrandissement
+- Portrait de Céline dans un format réduit pour rassurer sans dominer l’accueil
+- Intervention en pédiatrie à l’Hôpital de Quimper mise en avant
 - Identité graphique harmonisée avec le logo papillon fourni
 - Animations respectant `prefers-reduced-motion`
 - Aucun outil de build ni dépendance JavaScript
