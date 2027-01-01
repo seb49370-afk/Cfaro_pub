@@ -1,6 +1,6 @@
 # Céline Faro — Hypnothérapeute
 
-Site vitrine statique pour Céline Faro, auxiliaire de puériculture et hypnothérapeute à Ergué-Gabéric. Le site présente à parts égales les accompagnements des enfants, des adolescents et des adultes. Il précise que Céline exerce toujours en pédiatrie, à l’Hôpital de Quimper, et que son cabinet constitue une activité à mi-temps.
+Site vitrine statique pour Céline Faro, soignante et hypnothérapeute à Ergué-Gabéric. Le site présente à parts égales les accompagnements des enfants, des adolescents et des adultes. Il précise que Céline exerce toujours en pédiatrie, à l’Hôpital de Quimper, et que son cabinet constitue une activité à mi-temps.
 
 ## Fonctionnalités
 
