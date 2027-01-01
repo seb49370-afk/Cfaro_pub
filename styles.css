@@ -1456,6 +1456,87 @@ section {
   line-height: 1.75;
 }
 
+.info-card address + p {
+  margin-top: 8px;
+}
+
+.access-map {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(280px, 0.55fr);
+  overflow: hidden;
+  margin: 22px 0 0;
+  border: 1px solid var(--line);
+  border-radius: 27px;
+  background: var(--white);
+}
+
+.access-map > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #f2f3f7;
+}
+
+.access-map figcaption {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: center;
+  padding: 34px;
+}
+
+.access-map figcaption .card-label {
+  margin-bottom: 13px;
+}
+
+.access-map figcaption strong {
+  margin-bottom: 13px;
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.access-map figcaption > span:last-child {
+  color: var(--muted);
+  font-size: 0.86rem;
+  line-height: 1.7;
+}
+
+.cabinet-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-top: 22px;
+}
+
+.cabinet-photo {
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 27px;
+  background: var(--white);
+}
+
+.cabinet-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 300ms ease;
+}
+
+.cabinet-photo:hover img {
+  transform: scale(1.02);
+}
+
+.cabinet-photo figcaption {
+  padding: 17px 22px;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
 .schedule-note {
   display: flex;
   align-items: center;
@@ -1819,6 +1900,14 @@ section {
     grid-template-columns: 1fr;
   }
 
+  .access-map {
+    grid-template-columns: 1fr;
+  }
+
+  .access-map figcaption {
+    padding: 26px;
+  }
+
   .closing-card {
     padding: 40px;
   }
@@ -2159,6 +2248,18 @@ section {
   .info-card address,
   .info-card > p:not(.card-label) {
     max-width: 100%;
+  }
+
+  .access-map figcaption {
+    padding: 22px;
+  }
+
+  .access-map figcaption strong {
+    font-size: 1.45rem;
+  }
+
+  .cabinet-gallery {
+    grid-template-columns: 1fr;
   }
 
   .schedule-note {

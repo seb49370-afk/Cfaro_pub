@@ -8,6 +8,7 @@ Site vitrine statique pour Céline Faro, hypnothérapeute à Ergué-Gabéric. La
 - Navigation mobile accessible au clavier
 - Présentations de l’hypnose ericksonienne et de la thérapie brève IMO
 - Parcours professionnel, tarifs et informations pratiques
+- Nouvelle adresse, plan d’accès et photos du cabinet
 - Identité graphique harmonisée avec le logo papillon fourni
 - Animations respectant `prefers-reduced-motion`
 - Aucun outil de build ni dépendance JavaScript
@@ -20,12 +21,16 @@ Site vitrine statique pour Céline Faro, hypnothérapeute à Ergué-Gabéric. La
 - Rose poudré : `#F3D7E5` et `#FBEEF5`
 - Blanc cassé : `#FFF9FC`
 
+## Nouvelle adresse
+
+Depuis le 1er janvier 2027, le cabinet se trouve au 3 place Jean Le Corre, 29500 Ergué-Gabéric. L’accès se fait par la venelle de la Mairie.
+
 ## Structure
 
 - `index.html` : contenus et structure sémantique
 - `styles.css` : identité visuelle et mise en page responsive
 - `script.js` : menu mobile, animations et année du pied de page
-- `assets/` : logo fourni, papillon détouré et optimisé, favicon SVG
+- `assets/` : logo, papillon, plan d’accès, photos du cabinet et favicon
 
 ## Prévisualisation locale
 
@@ -39,4 +44,4 @@ Ouvrir ensuite `http://127.0.0.1:8000` dans un navigateur.
 
 Les coordonnées téléphoniques, l’adresse e-mail et un éventuel lien de réservation n’ont pas été fournis. Ils restent à ajouter dans la section « Informations pratiques » et dans les appels à l’action avant la mise en ligne.
 
-Les polices Fraunces et DM Sans sont chargées depuis Google Fonts, avec des polices système de secours.
+Les photos du cabinet sont chargées en différé et leurs métadonnées EXIF/GPS ont été retirées. Les polices Fraunces et DM Sans sont chargées depuis Google Fonts, avec des polices système de secours.
