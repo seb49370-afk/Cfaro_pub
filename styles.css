@@ -975,6 +975,10 @@ section {
   gap: 22px;
 }
 
+.audience-grid-children {
+  grid-template-columns: repeat(2, 1fr);
+}
+
 .audience-card {
   display: flex;
   flex-direction: column;
@@ -1047,6 +1051,10 @@ section {
   margin-bottom: 0;
   color: var(--muted);
   font-size: 0.9rem;
+}
+
+.audience-card .network-list {
+  margin-top: 24px;
 }
 
 .audience-card-featured > p {
