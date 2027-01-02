@@ -7,6 +7,7 @@ Site vitrine statique pour Céline Faro, soignante et hypnothérapeute à Ergué
 - Neuf pages responsive pour mobile, tablette et ordinateur
 - Navigation avec page active et menu mobile accessible au clavier
 - Réservation en ligne via Itiaki avec des boutons harmonisés à la charte du site
+- Nom de domaine `hypno29.fr` mis en avant dans les en-têtes, pieds de page et URL canoniques
 - Pages dédiées à chaque public, aux techniques, au parcours, aux informations pratiques, aux tarifs et aux mentions légales
 - Double rôle de Céline et poursuite de son exercice en pédiatrie, à l’Hôpital de Quimper, avec un cabinet à mi-temps
 - Vrai papillon fourni utilisé dans l’accueil et dans le favicon
