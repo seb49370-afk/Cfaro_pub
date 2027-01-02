@@ -975,7 +975,7 @@ section {
   gap: 22px;
 }
 
-.audience-grid-children {
+.audience-grid-four {
   grid-template-columns: repeat(2, 1fr);
 }
 
