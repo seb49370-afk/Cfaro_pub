@@ -468,6 +468,11 @@ section {
   color: var(--muted);
 }
 
+.page-hero-cards {
+  display: grid;
+  gap: 18px;
+}
+
 .page-hero-card {
   display: flex;
   flex-direction: column;
@@ -1097,6 +1102,12 @@ section {
   margin: 3px 0 0;
   color: var(--muted);
   font-size: 0.82rem;
+}
+
+.parent-note p strong {
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 700;
 }
 
 .parent-note-tag {
