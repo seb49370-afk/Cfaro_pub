@@ -12,7 +12,7 @@ Site vitrine statique pour Céline Faro, soignante et hypnothérapeute à Ergué
 - Vrai papillon fourni utilisé dans l’accueil et dans le favicon
 - Portrait de Céline agrandi dans un médaillon de la page parcours, sans mention hospitalière sous la photo
 - Plan d’accès d’origine et photos du cabinet compactes avec agrandissement
-- Page « Mentions légales » avec des zones explicitement marquées « À compléter »
+- Page « Mentions légales » complétée avec les informations sur l’éditeur, l’hébergement et l’utilisation du site
 - Animations respectant `prefers-reduced-motion`
 - Aucun outil de build ni dépendance JavaScript
 
@@ -26,7 +26,7 @@ Site vitrine statique pour Céline Faro, soignante et hypnothérapeute à Ergué
 - `parcours.html` : expérience hospitalière toujours active, formations et réseau de cinq professions libérales
 - `infos-pratiques.html` : accès par la venelle de la Mairie, plan d’accès d’origine, photos et rendez-vous
 - `tarifs.html` : tarifs, règlement et prise en charge
-- `mentions-legales.html` : informations légales à compléter avant publication
+- `mentions-legales.html` : éditeur, hébergement, propriété intellectuelle, données personnelles et conditions d’utilisation
 
 ## Charte graphique
 
@@ -59,10 +59,10 @@ Ouvrir ensuite `http://127.0.0.1:8000` dans un navigateur.
 
 Les boutons de réservation ouvrent la page [Itiaki de Céline Faro](https://rdv.itiaki.com/cfaro-hypnotherapie) dans un nouvel onglet sécurisé.
 
-## Avant publication
+## Informations complémentaires
 
-Les coordonnées téléphoniques et l’adresse e-mail n’ont pas été fournis. Elles restent à ajouter dans la page « Infos pratiques », notamment pour les rendez-vous téléphoniques des enfants de moins de 6 ans.
+Les coordonnées téléphoniques et l’adresse e-mail sont renseignées dans la page « Mentions légales ».
 
-La page « Mentions légales » contient plusieurs zones « À compléter » : hébergement, contacts, propriété intellectuelle, données personnelles, cookies et conditions d’utilisation. Elles doivent être renseignées et validées avant la mise en ligne.
+La page « Mentions légales » présente l’éditeur, la directrice de publication, le SIRET, les coordonnées, l’hébergement OVH, les droits sur les photographies, l’absence de collecte directe de données et les conditions d’utilisation.
 
 Le portrait medium et le papillon ont été optimisés et leurs métadonnées ont été retirées. Les photos du cabinet sont chargées en différé et leurs métadonnées EXIF/GPS ont également été retirées. Les polices Fraunces et DM Sans sont chargées depuis Google Fonts, avec des polices système de secours.

@@ -574,15 +574,15 @@ section {
 .legal-card p {
   color: var(--muted);
   font-size: 0.9rem;
+  overflow-wrap: anywhere;
 }
 
-.legal-placeholder {
-  padding: 14px 16px;
-  border-left: 3px solid var(--raspberry);
-  border-radius: 0 12px 12px 0;
-  background: var(--blush-light);
-  color: var(--muted);
-  font-size: 0.86rem;
+.legal-card a {
+  color: var(--raspberry);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
 }
 
 .legal-list {
@@ -613,8 +613,7 @@ section {
   overflow-wrap: anywhere;
 }
 
-.legal-card p:last-child,
-.legal-card .legal-placeholder:last-child {
+.legal-card p:last-child {
   margin-bottom: 0;
 }
 
