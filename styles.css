@@ -1477,6 +1477,10 @@ section {
   font-size: 0.85rem;
 }
 
+.network-card > .network-medical-note {
+  grid-column: 1 / -1;
+}
+
 .network-list {
   display: flex;
   grid-column: 1 / -1;
