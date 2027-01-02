@@ -343,13 +343,6 @@ section {
   text-transform: uppercase;
 }
 
-.brand-text > .brand-domain {
-  color: var(--raspberry);
-  font-size: 0.68rem;
-  letter-spacing: 0.08em;
-  text-transform: none;
-}
-
 .main-nav {
   display: flex;
   align-items: center;
@@ -2013,15 +2006,11 @@ section {
   font-size: 0.66rem;
 }
 
-.domain-link {
-  color: var(--raspberry);
+.footer-bottom .domain-link {
+  color: var(--rose-light);
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 3px;
-}
-
-.footer-bottom .domain-link {
-  color: var(--rose-light);
 }
 
 .js .reveal {
